@@ -1,0 +1,7 @@
+{
+  "efficiency": 0.7,
+  "exhaust": "minecraft:water",
+  "fluids": "#c:steam",
+  "speed": 1.2,
+  "torque": 0.7
+}

@@ -149,3 +149,174 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: kubejsstudio:pressure_chamber/carbon_sheet_pressure
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/pressure_chamber/carbon_sheet_pressure',
+      {
+        "type": "pneumaticcraft:pressure_chamber",
+        "inputs": [{"count":1,"tag":"kubejs:refined_carbon_hunk"}],
+        "pressure": 4.9,
+        "results": [{"count":1,"id":"chemica:mixing/carbon_fiber_composite_sheet"}]
+      }
+    )
+})
+// kubejsstudio custom: productivemetalworks:melting/ores/diamond
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'productivemetalworks:recipe/melting/ores/diamond',
+      {
+        "type": "productivemetalworks:item_melting",
+        "ingredient": {"tag":"c:ores/diamond"},
+        "maximum_temperature": 0,
+        "minimum_temperature": 1000,
+        "result": [{"amount":300,"id":"productivemetalworks:molten_carbon"}]
+      }
+    )
+})
+// kubejsstudio custom: productivemetalworks:melting/dusts/diamond
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'productivemetalworks:recipe/melting/dusts/diamond',
+      {
+        "neoforge:conditions": [
+          {
+            "type": "neoforge:not",
+            "value": {"type":"neoforge:tag_empty","tag":"c:dusts/diamond"}
+          }
+        ],
+        "type": "productivemetalworks:item_melting",
+        "ingredient": {"tag":"c:dusts/diamond"},
+        "maximum_temperature": 0,
+        "minimum_temperature": 1000,
+        "result": [{"amount":100,"id":"productivemetalworks:molten_carbon"}]
+      }
+    )
+})
+// kubejsstudio custom: productivemetalworks:melting/storage_blocks/diamond
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'productivemetalworks:recipe/melting/storage_blocks/diamond',
+      {
+        "type": "productivemetalworks:item_melting",
+        "ingredient": {"tag":"c:storage_blocks/diamond"},
+        "maximum_temperature": 0,
+        "minimum_temperature": 1000,
+        "result": [{"amount":900,"id":"productivemetalworks:molten_carbon"}]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:fluid_pipe_from_iron
+ServerEvents.recipes(event => {
+    event.shaped(
+      Item.of('embers:fluid_pipe', 4),
+      ['#A#'],
+      { '#': '#c:ingots/iron', 'A': '#c:plates/iron' }
+    ).id('kubejsstudio:fluid_pipe_from_iron')
+})
+// kubejsstudio custom: kubejsstudio:fluid_extractor_from_iron
+ServerEvents.recipes(event => {
+    event.shaped(
+      'embers:fluid_extractor',
+      [' # ', 'ABA', ' # '],
+      {
+        '#': '#c:dusts/redstone',
+        'A': 'embers:fluid_pipe',
+        'B': '#c:plates/iron'
+      }
+    ).id('kubejsstudio:fluid_extractor_from_iron')
+})
+// kubejsstudio custom: tfmg:coking/coal
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'tfmg:recipe/coking/coal',
+      {
+        "type": "tfmg:coking",
+        "ingredients": [{"tag":"c:coal"}],
+        "processing_time": 1200,
+        "results": [
+          {"id":"tfmg:coal_coke"},
+          {"amount":1,"id":"tfmg:creosote"},
+          {"amount":30,"id":"tfmg:carbon_dioxide"}
+        ]
+      }
+    )
+})
+// kubejsstudio custom: tfmg:industrial_blasting/steel_from_raw_iron
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'tfmg:recipe/industrial_blasting/steel_from_raw_iron',
+      {
+        "type": "tfmg:industrial_blasting",
+        "hot_air_usage": 10,
+        "ingredients": [{"tag":"c:raw_materials/iron"},{"tag":"tfmg:flux"}],
+        "processing_time": 80,
+        "results": [
+          {"amount":180,"id":"tfmg:molten_steel"},
+          {"amount":160,"id":"tfmg:molten_slag"},
+          {"amount":200,"id":"tfmg:furnace_gas"}
+        ]
+      }
+    )
+})
+// kubejsstudio custom: tfmg:industrial_blasting/steel_from_dust
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'tfmg:recipe/industrial_blasting/steel_from_dust',
+      {
+        "neoforge:conditions": [{"type":"tfmg:tag_filled","tag":"c:dusts/iron"}],
+        "type": "tfmg:industrial_blasting",
+        "hot_air_usage": 10,
+        "ingredients": [{"tag":"c:dusts/iron"},{"tag":"tfmg:flux"}],
+        "processing_time": 40,
+        "results": [
+          {"amount":90,"id":"tfmg:molten_steel"},
+          {"amount":80,"id":"tfmg:molten_slag"},
+          {"amount":20,"id":"tfmg:furnace_gas"}
+        ]
+      }
+    )
+})
+// kubejsstudio custom: tfmg:industrial_blasting/steel
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'tfmg:recipe/industrial_blasting/steel',
+      {
+        "type": "tfmg:industrial_blasting",
+        "hot_air_usage": 10,
+        "ingredients": [{"item":"create:crushed_raw_iron"},{"tag":"tfmg:flux"}],
+        "processing_time": 40,
+        "results": [
+          {"amount":90,"id":"tfmg:molten_steel"},
+          {"amount":80,"id":"tfmg:molten_slag"},
+          {"amount":200,"id":"tfmg:furnace_gas"}
+        ]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:casting/ingots/steel
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/casting/ingots/steel',
+      {
+        "type": "productivemetalworks:item_casting",
+        "cast": {"item":"productivemetalworks:ingot_cast"},
+        "consume_cast": false,
+        "fluid": {"amount":90,"tag":"c:molten_steel"},
+        "result": {"count":1,"id":"tfmg:steel_ingot"}
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:casting/ingots/nickel
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/casting/ingots/nickel',
+      {
+        "type": "productivemetalworks:item_casting",
+        "cast": {"item":"productivemetalworks:ingot_cast"},
+        "consume_cast": false,
+        "fluid": {"amount":90,"tag":"c:molten_nickel"},
+        "result": {"count":1,"id":"tfmg:nickel_ingot"}
+      }
+    )
+})

@@ -1,0 +1,21 @@
+#Master Cyber Vanity switch. When true, per-implant hide keys below apply.
+#When false, all cyberware visuals render normally.
+cyberVanityEnabled = true
+#Stable implant keys to hide while Cyber Vanity is enabled.
+#Format: SLOT:index:namespace:path  (e.g. LARM:0:createcybernetics:basecyberware_leftarm)
+#Meta keys: __meta:highlights , __meta:limb_hiding
+hiddenImplants = []
+#How long an implant set to 'Hide until used' stays visible after its owner
+#attacks, gets hurt, aims or blocks. Applies to how you see every player.
+# Default: 4.0
+# Range: 0.5 ~ 60.0
+revealSeconds = 4.0
+#Vanity status chip on screen: ALWAYS, ON_CHANGE (shows for 3 seconds after a change) or OFF.
+#Allowed Values: ALWAYS, ON_CHANGE, OFF
+hudMode = "ALWAYS"
+#Screen corner for the vanity status chip.
+#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+hudCorner = "BOTTOM_RIGHT"
+#Saved vanity presets (slots 1-4). Shift-click a preset button in the menu to save.
+#Format: enabled;key,key,...  (empty = unused slot)
+presets = ["", "", "", ""]

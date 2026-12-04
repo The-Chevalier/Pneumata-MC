@@ -7,6 +7,8 @@
    event.add('c:backpack_fibers', 'farmersdelight:canvas')
    event.add('c:backpack_fibers', 'minecraft:leather')
    event.add('c:backpack_fibers', 'tfmg:synthetic_leather')
+   event.add('c:steam', 'embers:steam')
+   event.add('minecraft:axes', 'silentgear:mattock')
 //   // Get the #forge:cobblestone tag collection and remove Mossy Cobblestone from it
 //  event.remove('forge:cobblestone', 'minecraft:mossy_cobblestone')
 

@@ -1,0 +1,21 @@
+filename = 'naturallychargedcreepers-1.21.1-3.7.jar'
+name = 'Naturally Charged Creepers'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-3.7-fabric+forge+neo'
+
+[download]
+hash = 'cd8a5eb9427fd481675d3800958d26b2274008a1b0acc42570cb4bcfc91d439dbdf92e8ad49f62f3e9a7a7fadeb1cee94c50b56538cd37b6ce9e3a8a3835a10a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/j5LquiGA/versions/tgJG408J/naturallychargedcreepers-1.21.1-3.7.jar'
+
+[update.modrinth]
+mod-id = 'j5LquiGA'
+version = 'tgJG408J'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'

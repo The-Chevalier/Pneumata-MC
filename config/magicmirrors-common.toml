@@ -1,0 +1,90 @@
+[keybind]
+	#Whether the Use Magic Mirror key works. When false the server ignores the key silently;
+	#right-click use is unaffected.
+	allowKeybindActivation = true
+
+[magicMirror]
+	#How many blocks of travel cost 1 XP level when using the Magic Mirror.
+	#Example: 1000 means a 1000-block teleport costs 1 level, 2000 blocks costs 2 levels, etc.
+	#Cost is always rounded up, and is free when distance is effectively zero.
+	# Default: 1000
+	# Range: > 1
+	blocksPerLevel = 1000
+	#Ticks the player must hold right-click to charge the Magic Mirror (20 ticks = 1 second).
+	# Default: 40
+	# Range: > 1
+	useDurationTicks = 40
+	#Cooldown in ticks applied to all mirrors after the Magic Mirror is used,
+	#like an ender pearl's cooldown (20 ticks = 1 second). 0 disables the cooldown.
+	# Default: 20
+	# Range: > 0
+	cooldownTicks = 20
+	#Number of uses before the Magic Mirror shatters; each successful use costs 1 durability.
+	#1 makes it single-use. 0 makes it unbreakable. Applies live; mirrors keep accumulated damage.
+	# Default: 0
+	# Range: > 0
+	maxDurability = 0
+
+[roundTripMagicMirror]
+	#Ticks the player must hold right-click to charge the Round-Trip Magic Mirror (20 ticks = 1 second).
+	# Default: 40
+	# Range: > 1
+	useDurationTicks = 40
+	#Cooldown in ticks applied to all mirrors after the Round-Trip Magic Mirror is used,
+	#like an ender pearl's cooldown (20 ticks = 1 second). 0 disables the cooldown.
+	# Default: 20
+	# Range: > 0
+	cooldownTicks = 20
+	#Number of uses before the Round-Trip Magic Mirror shatters; each successful use costs 1 durability.
+	#1 makes it single-use. 0 makes it unbreakable. Applies live; mirrors keep accumulated damage.
+	# Default: 6
+	# Range: > 0
+	maxDurability = 6
+
+[deathRecallMirror]
+	#Ticks the player must hold right-click to charge the Death Recall Mirror (20 ticks = 1 second).
+	# Default: 40
+	# Range: > 1
+	useDurationTicks = 40
+	#Cooldown in ticks applied to all mirrors after the Death Recall Mirror is used,
+	#like an ender pearl's cooldown (20 ticks = 1 second). 0 disables the cooldown.
+	# Default: 20
+	# Range: > 0
+	cooldownTicks = 20
+	#Number of uses before the Death Recall Mirror shatters; each successful use costs 1 durability.
+	#1 makes it single-use. 0 makes it unbreakable. Applies live; mirrors keep accumulated damage.
+	# Default: 1
+	# Range: > 0
+	maxDurability = 1
+
+[portalRecallMirror]
+	#Ticks the player must hold right-click to charge the Portal Recall Mirror (20 ticks = 1 second).
+	# Default: 40
+	# Range: > 1
+	useDurationTicks = 40
+	#Cooldown in ticks applied to all mirrors after the Portal Recall Mirror is used,
+	#like an ender pearl's cooldown (20 ticks = 1 second). 0 disables the cooldown.
+	# Default: 20
+	# Range: > 0
+	cooldownTicks = 20
+	#Number of uses before the Portal Recall Mirror shatters; each successful use costs 1 durability.
+	#1 makes it single-use. 0 makes it unbreakable. Applies live; mirrors keep accumulated damage.
+	# Default: 1
+	# Range: > 0
+	maxDurability = 1
+
+[endRecallMirror]
+	#Ticks the player must hold right-click to charge the End Recall Mirror (20 ticks = 1 second).
+	# Default: 40
+	# Range: > 1
+	useDurationTicks = 40
+	#Cooldown in ticks applied to all mirrors after the End Recall Mirror is used,
+	#like an ender pearl's cooldown (20 ticks = 1 second). 0 disables the cooldown.
+	# Default: 20
+	# Range: > 0
+	cooldownTicks = 20
+	#Number of uses before the End Recall Mirror shatters; each successful use costs 1 durability.
+	#1 makes it single-use. 0 makes it unbreakable. Applies live; mirrors keep accumulated damage.
+	# Default: 1
+	# Range: > 0
+	maxDurability = 1

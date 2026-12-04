@@ -279,7 +279,7 @@ ServerEvents.recipes((event) => {
 
 	event.recipes.pneumaticcraft.thermo_plant({
 		inputs: { fluid: { amount: 500, tag: 'minecraft:water' } },
-		outputs: { fluid_output: { amount: 500, id: 'embers:steam' } },
+		outputs: { fluid_output: { amount: 1000, id: 'embers:steam' } },
 		pressure: 0.0,
 		temperature: { min: 373 }
 	}).id('kubejs:thermo/steamwater')
@@ -412,6 +412,10 @@ ServerEvents.recipes((event) => {
 	event.shapeless('createaddition:copper_spool', ['tfmg:copper_spool'])
 	event.shapeless('tfmg:copper_spool', ['createaddition:copper_spool'])
 
+//Cast Slag Block Through Foundry
+PMW.blockCast(event, 'tfmg:slag_block',
+	'minecraft:air', 
+	'tfmg:molten_slag', 20)
 	//Old PMW Steel Alloying makes Cast Iron
 //Creating Molten Cast Iron from Iron and Carbon
 PMW.alloy(event, 'kubejs:molten_cast_iron', 360, [
@@ -446,7 +450,64 @@ PMW.melt(event, 'kubejs:refined_carbon_hunk', 'productivemetalworks:molten_carbo
 //Carbon Hunk to Plate
 event.recipes.pneumaticcraft.pressure_chamber(
     [{ count: 1, id: 'chemica:carbon_fiber_composite_sheet' }],
-    [{ count: 4, item: 'kubejs:refined_carbon_hunk' }],
-    4.9
+    [{ count: 1, item: 'kubejs:refined_carbon_hunk' }],
+    2.0
 ).id('mypack:pressure/carbon_sheet')
+
+//
+// PNEUMATIC ARCANA ---------------------------
+// Malum PNC Compat
+
+//Sacred and Wicked to Earthen
+event.recipes.pneumaticcraft.pressure_chamber(
+    [{ count: 1, id: 'malum:earthen_spirit' }],
+    [{ count: 1, item: 'malum:sacred_spirit' }, { count: 1, item: 'malum:wicked_spirit' }],
+    2.0
+).id('mypack:pneumatic_arcana/sacred_wicked_to_earthen')
+
+//Arcane and Aerial to Aqueous
+event.recipes.pneumaticcraft.pressure_chamber(
+    [{ count: 1, id: 'malum:aqueous_spirit' }],
+    [{ count: 1, item: 'malum:arcane_spirit' }, { count: 1, item: 'malum:aerial_spirit' }],
+    2.0
+).id('mypack:pneumatic_arcana/arcane_aerial_to_aqueous')
+
+//Aqueous + Aerial = Infernal
+event.recipes.pneumaticcraft.pressure_chamber(
+    [{ count: 1, id: 'malum:infernal_spirit' }],
+    [{ count: 1, item: 'malum:aqueous_spirit' }, { count: 1, item: 'malum:aerial_spirit' }],
+    2.0
+).id('mypack:pneumatic_arcana/aqueous_aerial_to_infernal')
+
+//Arcane and Aqueous to Aerial
+event.recipes.pneumaticcraft.pressure_chamber(
+    [{ count: 1, id: 'malum:aerial_spirit' }],
+    [{ count: 1, item: 'malum:arcane_spirit' }, { count: 1, item: 'malum:aqueous_spirit' }],
+    2.0
+).id('mypack:pneumatic_arcana/arcane_aqueous_to_aerial')
+
+//Wicked and Infernal to Sacred
+event.recipes.pneumaticcraft.pressure_chamber(
+    [{ count: 1, id: 'malum:sacred_spirit' }],
+    [{ count: 1, item: 'malum:wicked_spirit' }, { count: 1, item: 'malum:infernal_spirit' }],
+    2.0
+).id('mypack:pneumatic_arcana/wicked_infernal_to_earthen')
+
+//Arcane and Wicked to Eldritch
+event.recipes.pneumaticcraft.pressure_chamber(
+    [{ count: 1, id: 'malum:eldritch_spirit' }],
+    [{ count: 1, item: 'malum:arcane_spirit' }, { count: 1, item: 'malum:wicked_spirit' }],
+    2.0
+).id('mypack:pneumatic_arcana/arcane_wicked_to_eldritch')
+
+//-------------
+
+//Arcane Essence into Mana
+	event.recipes.pneumaticcraft.thermo_plant({
+		inputs: { item: { amount: 1, item: 'irons_spellbooks:arcane_essence' } },
+		outputs: { fluid_output: { amount: 1000, id: 'create_wizardry:mana' } },
+		pressure: 1.0,
+		temperature: { min: 0 }
+	}).id('kubejs:pncarcana/mana')
+
 })

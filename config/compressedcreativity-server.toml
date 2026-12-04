@@ -30,7 +30,7 @@
 		#Default value: 10.0
 		# Default: 10.0
 		# Range: 0.0 ~ 999999.0
-		base_production = 10.0
+		base_production = 2.0
 		#Pressure Tier of the machine
 		#All but CUSTOM one match Pressure Tiers from PNC:R
 		#Allowed Values: TIER_ONE, TIER_ONE_HALF, TIER_TWO, CUSTOM
@@ -142,7 +142,7 @@
 		#Default value: 3.0
 		# Default: 3.0
 		# Range: 0.0 ~ 20.0
-		work_pressure = 3.0
+		work_pressure = 1.0
 		#Pressure Tier of the machine
 		#All but CUSTOM one match Pressure Tiers from PNC:R
 		#Allowed Values: TIER_ONE, TIER_ONE_HALF, TIER_TWO, CUSTOM

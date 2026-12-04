@@ -1,0 +1,3 @@
+#Allow crafting the Vanity Implant (Synthskin + Amethyst Shard + Glow Ink Sac + Glass Pane).
+#Villager drops keep working either way. Takes effect on the next world load / /reload.
+enableImplantRecipe = true
