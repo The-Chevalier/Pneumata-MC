@@ -138,40 +138,40 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:magma_cube": true
-			"minecraft:tropical_fish": false
-			"netherexp:ecto_slab": true
-			"minecraft:blaze": true
-			"netherexp:apparition": true
-			"minecraft:skeleton_horse": true
-			"minecraft:zombie": true
-			"luminous_nether:soul_furnace": true
-			"scguns:redcoat": true
-			"minecraft:wither_skeleton": true
-			"minecraft:spider": true
-			"minecraft:mule": true
-			"minecraft:skeleton": true
-			"luminous_nether:crimson_walker": true
-			"minecraft:zombie_horse": true
+			"luminous_nether:warped_mushlin_king": true
 			"scguns:hornlin": true
-			"netherexp:vessel": true
-			"minecraft:axolotl": true
+			"minecraft:magma_cube": true
+			"minecraft:zombified_piglin": true
+			"minecraft:pig": true
+			"netherexp:apparition": true
+			"minecraft:zombie_horse": true
+			"minecraft:witch": true
+			"minecraft:strider": true
+			"minecraft:skeleton_horse": true
 			"minecraft:squid": true
 			"minecraft:hoglin": true
-			"minecraft:pig": true
-			"minecraft:enderman": true
-			"minecraft:villager": true
-			"luminous_nether:revenant_skeleton": true
-			"luminous_nether:warped_mushlin_king": true
-			"embers:ancient_golem": true
-			"minecraft:bat": true
-			"minecraft:parrot": true
-			"minecraft:zombified_piglin": true
-			"minecraft:horse": true
-			"minecraft:witch": true
-			"artifacts:mimic": true
+			"minecraft:skeleton": true
 			"minecraft:piglin": true
-			"minecraft:strider": true
+			"minecraft:wither_skeleton": true
+			"minecraft:bat": true
+			"minecraft:zombie": true
+			"luminous_nether:crimson_walker": true
+			"luminous_nether:soul_furnace": true
+			"minecraft:tropical_fish": false
+			"netherexp:ecto_slab": true
+			"minecraft:axolotl": true
+			"minecraft:villager": true
+			"embers:ancient_golem": true
+			"minecraft:horse": true
+			"minecraft:parrot": true
+			"scguns:redcoat": true
+			"minecraft:mule": true
+			"minecraft:spider": true
+			"artifacts:mimic": true
+			"netherexp:vessel": true
+			"minecraft:enderman": true
+			"luminous_nether:revenant_skeleton": true
+			"minecraft:blaze": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
