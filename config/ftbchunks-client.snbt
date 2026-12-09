@@ -138,40 +138,40 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"luminous_nether:warped_mushlin_king": true
 			"scguns:hornlin": true
-			"minecraft:magma_cube": true
-			"minecraft:zombified_piglin": true
-			"minecraft:pig": true
-			"netherexp:apparition": true
-			"minecraft:zombie_horse": true
-			"minecraft:witch": true
-			"minecraft:strider": true
-			"minecraft:skeleton_horse": true
-			"minecraft:squid": true
-			"minecraft:hoglin": true
-			"minecraft:skeleton": true
-			"minecraft:piglin": true
-			"minecraft:wither_skeleton": true
-			"minecraft:bat": true
-			"minecraft:zombie": true
-			"luminous_nether:crimson_walker": true
 			"luminous_nether:soul_furnace": true
 			"minecraft:tropical_fish": false
-			"netherexp:ecto_slab": true
-			"minecraft:axolotl": true
-			"minecraft:villager": true
-			"embers:ancient_golem": true
-			"minecraft:horse": true
-			"minecraft:parrot": true
-			"scguns:redcoat": true
-			"minecraft:mule": true
-			"minecraft:spider": true
+			"minecraft:pig": true
+			"minecraft:hoglin": true
 			"artifacts:mimic": true
-			"netherexp:vessel": true
+			"scguns:redcoat": true
+			"minecraft:bat": true
 			"minecraft:enderman": true
+			"netherexp:vessel": true
+			"minecraft:skeleton": true
+			"luminous_nether:warped_mushlin_king": true
+			"minecraft:axolotl": true
+			"minecraft:witch": true
+			"minecraft:zombie": true
+			"minecraft:zombie_horse": true
 			"luminous_nether:revenant_skeleton": true
+			"minecraft:strider": true
+			"minecraft:magma_cube": true
+			"netherexp:apparition": true
+			"luminous_nether:crimson_walker": true
 			"minecraft:blaze": true
+			"minecraft:villager": true
+			"minecraft:zombified_piglin": true
+			"minecraft:piglin": true
+			"embers:ancient_golem": true
+			"minecraft:mule": true
+			"minecraft:squid": true
+			"minecraft:parrot": true
+			"minecraft:skeleton_horse": true
+			"netherexp:ecto_slab": true
+			"minecraft:horse": true
+			"minecraft:spider": true
+			"minecraft:wither_skeleton": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

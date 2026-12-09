@@ -10,7 +10,7 @@ ServerEvents.recipes((event) => {
 	//Fireclay Block
 	event.shapeless('3x productivemetalworks:fire_clay', ['minecraft:clay', '4x chemica:quartz_dust', '4x tfmg:bauxite_powder'])
 	//TFMG Fireproof Bricks from PM Fireclay Bricks
-	event.shaped('tfmg:fireproof_bricks', [
+	event.shaped('4x tfmg:fireproof_bricks', [
 		' NP',
 		' PN'
 	], {
@@ -499,6 +499,13 @@ event.recipes.pneumaticcraft.pressure_chamber(
     [{ count: 1, item: 'malum:arcane_spirit' }, { count: 1, item: 'malum:wicked_spirit' }],
     2.0
 ).id('mypack:pneumatic_arcana/arcane_wicked_to_eldritch')
+
+//Arcane to Experience
+event.recipes.pneumaticcraft.pressure_chamber(
+    [{ count: 1, id: 'create:experience_nugget' }],
+    [{ count: 1, item: 'malum:arcane_spirit' }],
+    -0.75
+).id('mypack:pneumatic_arcana/arcane_to_experience')
 
 //-------------
 

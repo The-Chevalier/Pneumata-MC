@@ -332,3 +332,22 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: kubejs:kjs/tfmg_fireproof_bricks
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejs:recipe/kjs/tfmg_fireproof_bricks',
+      {
+        "type": "kubejs:shaped",
+        "result": {"id":"tfmg:fireproof_bricks","count":4},
+        "pattern": [" NP"," PN"],
+        "key": {
+          "P": {"item":"productivemetalworks:fire_brick"},
+          "N": {"item":"minecraft:nether_brick"}
+        },
+        "_kubejs_changed_marker": {
+          "source": "server_scripts:p_recipes_mod_alterations.js",
+          "line": 13
+        }
+      }
+    )
+})

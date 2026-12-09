@@ -55,8 +55,7 @@ ServerEvents.generateData('after_mods', event => {
         "minSize": 1,
         "processingTime": 350,
         "results": [
-          {"amount":500,"id":"embers:steam"},
-          {"amount":500,"id":"minecraft:water"}
+          {"amount":1000,"id":"embers:steam"}
         ]
       }
     )
