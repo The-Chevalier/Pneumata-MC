@@ -1,5 +1,5 @@
 #Biome ids disabled for newly generated chunks. Example: ["minecraft:desert", "biomesoplenty:lavender_field"]
-disabledBiomes = ["minecraft:nether_wastes", "minecraft:plains"]
+disabledBiomes = ["minecraft:nether_wastes", "minecraft:plains", "minecraft:savanna"]
 #Legacy single fallback biome id used by older configs when fallbackBiomes is not present.
 fallbackBiome = "terralith:cloud_forest"
 #Fallback biome candidates for disabled biomes. Use ["default:all_enabled"] to reselect from the active biome source.

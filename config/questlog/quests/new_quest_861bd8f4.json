@@ -1,0 +1,25 @@
+{
+  "title": "Artificing",
+  "description": "Machinery has deep, intrinsic roots to the arcane, and tapping those connections can yield incredible results! To begin delving into artificing, acquire the Ancient Codex.",
+  "icon": {
+    "item": "embers:ancient_codex"
+  },
+  "chapter": "magic_stuff",
+  "sort_order": 4,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obtain the Ancient Codex",
+      "item": "embers:ancient_codex",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:new_quest_2ae19b33",
+      "required_amount": 1
+    }
+  ],
+  "rewards": []
+}
