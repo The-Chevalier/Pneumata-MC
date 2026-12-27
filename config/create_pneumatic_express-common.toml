@@ -1,0 +1,5 @@
+[transport]
+	#Maximum number of item stacks allowed to queue inside a single pipe block before backpressure stops pulling or pushing more items into it.
+	# Default: 4
+	# Range: 1 ~ 256
+	maxStuckStacksPerPipe = 4

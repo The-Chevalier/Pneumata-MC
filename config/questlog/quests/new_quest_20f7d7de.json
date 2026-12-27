@@ -1,0 +1,18 @@
+{
+  "title": "Armor Load Platform",
+  "description": "Industry can be channeled into highly resilient pneumatic armor, which can be loaded up with armor plating to augment its protectiveness.\n\nTo begin, create the Armor Load Platform.",
+  "icon": {
+    "item": "protection_pixel:armorloadplatform"
+  },
+  "chapter": "prot_pixel",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "protection_pixel:armorloadplatform",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [],
+  "rewards": []
+}

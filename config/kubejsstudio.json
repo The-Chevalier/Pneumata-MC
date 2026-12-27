@@ -45,8 +45,8 @@
   "pinnedFiles": [],
   "pinnedFolders": [],
   "favorites": [],
-  "recipesSelected": "kubejs:kjs/tfmg_fireproof_bricks_2",
-  "recipesSearch": "kubejs:kjs/tfmg_fireproof_bricks_2",
+  "recipesSelected": "icys-better-horses:upgraded_saddle",
+  "recipesSearch": "icys-better-horses:upgraded_saddle",
   "tagsRegistry": "item",
   "tagsSelected": "",
   "tagsSearch": "",
@@ -59,6 +59,7 @@
   "createSearch": "",
   "filesOpen": [],
   "recentPicks": [
+    "item minecraft:iron_ingot",
     "item #c:nuggets/iron",
     "item #c:ingots/copper",
     "item tfmg:coal_coke_dust",
@@ -69,8 +70,7 @@
     "item create:scoria",
     "item minecraft:soul_sand",
     "item #c:cobblestones/deepslate",
-    "item minecraft:amethyst_shard",
-    "item malum:coal_fragment"
+    "item minecraft:amethyst_shard"
   ],
   "filesActive": -1
 }

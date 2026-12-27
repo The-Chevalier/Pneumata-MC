@@ -1,0 +1,18 @@
+filename = 'modifier_keybinds-neoforge-1.1.1+1.21.1.jar'
+name = 'Modifier Keybinds'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.1+1.21.1-neoforge'
+
+[download]
+hash = '7deb013ef34a49ad63e47d9d3a31b0bff22b6eb2964cb3c6e4ff3148a492a21b12e34a359d104d25b8dca19f0c246739a5fe292265239291314909bfbfa98110'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fUIcgq6j/versions/oLku26bO/modifier_keybinds-neoforge-1.1.1%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'fUIcgq6j'
+version = 'oLku26bO'

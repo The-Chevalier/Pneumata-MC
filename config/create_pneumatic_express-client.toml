@@ -1,0 +1,23 @@
+[debug]
+	#If true, spawns debug airflow particles inside all pipes to visualize the network flow direction.
+	debugPipeAirflowParticles = false
+
+[performance]
+	#Maximum number of pneumatic item models rendered simultaneously. Set to 0 to disable item models without affecting item transport.
+	# Default: 64
+	# Range: 0 ~ 2048
+	maxRenderedItems = 64
+	#Maximum number of pneumatic item models rendered inside a single pipe block so a blockage never uses up the entire render budget.
+	# Default: 4
+	# Range: 1 ~ 64
+	maxRenderedItemsPerBlock = 4
+	#Maximum distance in blocks at which items inside pipes are rendered.
+	# Default: 64
+	# Range: 8 ~ 256
+	itemRenderDistanceBlocks = 64
+
+[visuals]
+	#Master toggle for stuck-pipe X-Ray outlines (shown only while wearing Engineer's Goggles).
+	stuckPipeOutlines = true
+	#Default enabled state for stuck-pipe X-Ray outlines (requires Engineer's Goggles). Toggle in-game with the hotkey.
+	gogglesXrayStuckOutlines = false

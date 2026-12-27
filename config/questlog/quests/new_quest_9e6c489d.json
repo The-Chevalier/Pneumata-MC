@@ -1,0 +1,19 @@
+{
+  "title": "Encyclopedia Arcana",
+  "description": "To begin delving into Spirit Magic, one must acquire the Encyclopedia Arcana. Through the collection and cultivation of spirits, many useful processes will be revealed.",
+  "icon": {
+    "item": "malum:encyclopedia_arcana"
+  },
+  "chapter": "magic_stuff",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obtain or craft the Encyclopedia Arcana",
+      "item": "malum:encyclopedia_arcana",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [],
+  "rewards": []
+}

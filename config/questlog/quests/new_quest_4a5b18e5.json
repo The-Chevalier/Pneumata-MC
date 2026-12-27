@@ -1,0 +1,18 @@
+{
+  "title": "Spellcasting",
+  "description": "The ambient magic of this world can be harnessed through scrolls temporarily, but more can be done with spellbooks, conduits for the arcane scripture.",
+  "icon": {
+    "item": "irons_spellbooks:copper_spell_book"
+  },
+  "chapter": "magic_stuff",
+  "sort_order": 3,
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "irons_spellbooks:copper_spell_book",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [],
+  "rewards": []
+}

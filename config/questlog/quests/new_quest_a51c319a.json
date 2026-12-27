@@ -1,0 +1,12 @@
+{
+  "title": "Spirit Pneumatics",
+  "description": "Various spirits can be combined under pressure to yield other spirits of different types. Arcane spirits can have their very essence decoupled inside a vacuum.",
+  "icon": {
+    "item": "create:experience_nugget"
+  },
+  "chapter": "magic_stuff",
+  "sort_order": 1,
+  "objectives": [],
+  "prerequisites": [],
+  "rewards": []
+}

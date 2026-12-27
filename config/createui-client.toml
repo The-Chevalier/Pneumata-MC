@@ -1,0 +1,71 @@
+#Master switch: false leaves every screen and the HUD with the game's own look
+enabled = true
+#Look of every skinned screen and of the HUD: stock_keeper (Create's Stock Keeper: cream banner,
+#wooden counter), copper_rail (a train: steel wagon on its chassis, copper rail, signals) or light_brass
+#(two light plates, ivory inventory on dark brass feet), brass_casing (Create's brass casing: a riveted
+#brass frame around dark wooden planks), or vanilla (the game's own look, nothing is reskinned).
+#The theme button opens a screen to pick one with a preview. Applies at once, without restarting
+#Allowed Values: STOCK_KEEPER, COPPER_RAIL, LIGHT_BRASS, VANILLA, BRASS_CASING, CREATIVE_CASING, ANDESITE_CASING, COPPER_CASING
+theme = "COPPER_RAIL"
+#Chests, barrels, ender chests, shulker boxes, dispensers, droppers and hoppers
+containers = true
+#Player inventory (E), survival and creative
+inventory = true
+#Crafting table, furnace, blast furnace and smoker
+workstations = true
+#The other workshops: enchanting table, anvil, grindstone, smithing table, loom, stonecutter,
+#cartography table, brewing stand, beacon, villager trades, horse (donkey, llama), crafter and lectern
+workstations_extra = true
+#Sophisticated Storage and Sophisticated Backpacks screens
+sophisticated = true
+#Jade: its box over the world in the theme's look (a Jade theme of CreateUI's, following the theme). Only
+#while Jade shows its default theme or one of CreateUI's: a theme chosen in Jade's settings is kept
+jade_theme = true
+#Straw Statues: the statue screen and its seven tabs (Statue Menus)
+straw_statues = true
+#Chisel Reborn: the chisel's screen
+chisel = true
+#FTB Library, FTB Teams and FTB Chunks screens, and the edge of FTB Chunks' minimap
+ftb = true
+#Nemo's Inventory Sorting: its sort, move and drop buttons and its chest filter box in the theme's look,
+#kept clear of the theme's title
+nemos_inventory_sorting = true
+#Curios API: its curio screen in the inventory's look, the curio slots on a panel of the theme
+curios = true
+#Extreme Sound Muffler: its screen in the theme's look (panel, title, list, search field, tabs and buttons)
+sound_muffler = true
+#Create: Tweaker Renew: its recipe editor in the theme's colours (wood, casings, plates, buttons)
+tweaker_renew = true
+#In-game HUD in the theme's look: hotbar, selection, off-hand slot, experience bar, hearts, hunger and armour
+hotbar = true
+#World and server lists, pause menu (Esc), options screens and the game's other screens
+menus = true
+#Title screen: the theme's frame behind its buttons and the splash on its title bar. Nothing is moved;
+#left off with FancyMenu, in demo mode, or when the buttons are not where the game puts them
+title = true
+#Create France website and Discord buttons on the pause menu and the title screen (in the column of
+#Create's menu button). Off by default
+links = false
+#Theme switcher button next to them (pause menu and title screen): each click moves to the next theme
+title_theme_button = true
+#Create's factory panorama behind the menus (instead of vanilla's)
+panorama = true
+#"Join the server" button on the title screen, in Multiplayer's place (or under it): one click connects to the server below
+join_server = true
+#Address of that server (host, or host:port). Empty (default): no button, Multiplayer stays
+join_server_address = ""
+#Text of the button. Empty: "Join the server", translated in the game's language
+join_server_label = ""
+#Small badge on the button with the players online (the server is pinged in the background)
+join_server_status = true
+#Multiplayer button on the title screen. Off by default while the "Join the server" button is shown, which then takes its place
+title_multiplayer = false
+#Minecraft Realms button on the title screen. Off by default
+title_realms = false
+#Player list (Tab) in the theme's look: one box per group, sort buttons (grade, team, voice, ping, name)
+#changed with the mouse wheel or the keys 1 to 5 while Tab is held. Ranks grades, FTB Teams teams and
+#Simple Voice Chat microphones are shown when those mods are there. Off by default: the game's own list
+tab_list = false
+#Sort of that player list, remembered from the last time: grade, team, voice, ping or name
+#Allowed Values: GRADE, TEAM, VOICE, PING, NAME
+tab_list_sort = "GRADE"

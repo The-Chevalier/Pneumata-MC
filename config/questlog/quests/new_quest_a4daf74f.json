@@ -1,0 +1,65 @@
+{
+  "title": "Blast Furnace",
+  "description": "The Blast Furnace is a hefty piece of equipment, but once assembled, it can open the door to steel, a vital material for many industrial avenues!",
+  "icon": {
+    "item": "tfmg:blast_furnace_output"
+  },
+  "chapter": "tfmg_steel",
+  "sort_order": 2,
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "name": "Craft Fireproof Bricks",
+      "item": "tfmg:fireproof_bricks",
+      "required_amount": 54
+    },
+    {
+      "type": "questlog:item_craft",
+      "name": "Craft Fireproof Brick Reinforcements",
+      "item": "tfmg:fireproof_brick_reinforcement",
+      "required_amount": 20
+    },
+    {
+      "type": "questlog:item_craft",
+      "name": "Craft Blast Furnace Hatch",
+      "item": "tfmg:blast_furnace_hatch",
+      "required_amount": 1
+    },
+    {
+      "type": "questlog:item_craft",
+      "name": "Craft Air Intakes",
+      "item": "tfmg:air_intake",
+      "required_amount": 4
+    },
+    {
+      "type": "questlog:item_craft",
+      "name": "Craft Blast Stoves",
+      "item": "tfmg:blast_stove",
+      "required_amount": 2
+    },
+    {
+      "type": "questlog:item_craft",
+      "name": "Craft Coke Ovens",
+      "item": "tfmg:coke_oven",
+      "required_amount": 9
+    }
+  ],
+  "prerequisites": [],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "embers:fluid_pipe",
+      "count": 36
+    },
+    {
+      "type": "questlog:item",
+      "item": "embers:fluid_extractor",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "pneumaticcraft:small_tank",
+      "count": 2
+    }
+  ]
+}

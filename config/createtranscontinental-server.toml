@@ -1,0 +1,49 @@
+################################################################################
+#
+#  DO NOT CHANGE ANYTHING IN THIS SECTION ON A WORLD YOU MEAN TO KEEP.
+#
+#  Every setting below changes where the track goes. A chunk keeps forever the
+#  track it was born with, so chunks generated before and after a change work out
+#  different routes and the track does not join where they meet: rails stopping
+#  dead at a chunk border, a viaduct ending in mid-air, a tunnel leading into
+#  solid rock.
+#
+#  That cannot be repaired afterwards. It is how the whole thing is built: no
+#  chunk ever asks a neighbour what it did, each works the route out on its own
+#  from the world seed and these values alone, and two chunks agree only because
+#  they started from the same numbers.
+#
+#  Set these before generating anything, or on a world you are about to wipe.
+#
+################################################################################
+#
+[railNetwork]
+	#Distance in blocks between two neighbouring nodes of the network. A node is where up
+	#to three lines meet, so this sets how far apart the lines run and how much track the
+	#world carries.
+	#
+	#Range 256 to 8192. Default 512.
+	# Default: 512
+	# Range: 256 ~ 8192
+	bondLength = 512
+	#How far the track keeps from a kind of structure, in blocks, where the size the
+	#structure declares for itself is wrong or missing. Most declare it correctly and need
+	#no entry here; anything that does not falls back to 96 blocks.
+	#
+	#One entry per line, as the set's id and the distance:
+	#  ["minecraft:villages=140", "minecraft:ocean_ruins=0"]
+	structureReach = []
+	#Which structures get a halt beside the line. A structure that matches nothing here gets none,
+	#and an empty list means no halts anywhere.
+	#
+	#An entry is either a structure tag, written with a leading #, or one structure set's id. The tag
+	#is the better of the two: #minecraft:village covers the villages of every mod that tags them,
+	#while an id only ever covers its own set.
+	#
+	#The order is the order they are served: where two of them stand near the same line only the
+	#first gets its halt, since a line keeps its halts apart.
+	#
+	#  ["#minecraft:village", "towns_and_towers:towns"]
+	#
+	#Run /ctc debug structures in game to see the sets this world holds and which of them are served.
+	haltStructures = ["#minecraft:village", "minecraft:villages", "towns_and_towers:towns", "terralith:rare_village", "minecraft:woodland_mansions", "minecraft:pillager_outposts", "minecraft:desert_pyramids", "minecraft:jungle_temples", "minecraft:swamp_huts", "minecraft:igloos"]
