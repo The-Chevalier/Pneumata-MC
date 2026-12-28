@@ -72,4 +72,5 @@ ServerEvents.recipes(event => {
     event.shaped(Item.of('pneumaticcraft:advanced_pressure_tube', 4), ['#A#', 'ABA', '#A#'], { '#': '#c:rods/steel', 'A': 'create:industrial_iron_block', 'B': 'pneumaticcraft:reinforced_pressure_tube' }).id('kubejsstudio:advanced_pressure_tube')
     event.shapeless(Item.of('pneumaticcraft:bandage', 4), ['kubejs:robotic_ichor_cell', 'minecraft:paper']).id('kubejsstudio:paper')
     event.shaped('kubejs:steam_engine_cylinder', ['#', 'A'], { '#': '#c:plates/andesite_alloy', 'A': '#c:ingots/brass' }).id('kubejsstudio:steam_engine_cylinder')
+    event.remove({ id: 'chemica:vat_machine_recipe/vat_reaction/steam' })
 })

@@ -351,3 +351,26 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: chemica:vat/reaction/steam
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'chemica:recipe/vat/reaction/steam',
+      {
+        "type": "tfmg:vat",
+        "heat_level": 1,
+        "ingredients": [{"type":"neoforge:tag","amount":1000,"tag":"c:water"}],
+        "min_size": 1,
+        "processing_time": 200,
+        "results": [
+          {"amount":1000,"id":"embers:steam"}
+        ]
+      }
+    )
+})
+// kubejsstudio custom: kubejsstudio:my_recipe
+ServerEvents.recipes(event => {
+    event.shapeless(
+      'minecraft:stone',
+      ['minecraft:cobblestone']
+    ).id('kubejsstudio:my_recipe')
+})

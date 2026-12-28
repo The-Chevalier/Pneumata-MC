@@ -66,6 +66,7 @@ ServerEvents.generateData('after_mods', event => {
     event.json('kubejsstudio:recipe/coal_coke_dust', {"type":"create:milling","ingredients":[{"item":"tfmg:coal_coke"}],"results":[{"id":"tfmg:coal_coke_dust"}],"processing_time":200})
     event.json('compressedcreativity:recipe/crafting/compressed_air_engine', {"type":"minecraft:crafting_shaped","pattern":[" #A","BCD"," BA"],"key":{"#":{"item":"pneumaticcraft:pressure_tube"},"A":{"tag":"c:ingots/copper"},"B":{"tag":"c:plates/copper"},"C":{"item":"compressedcreativity:engine_rotor"},"D":{"tag":"c:ingots/compressed_iron"}},"result":{"id":"compressedcreativity:compressed_air_engine","count":1}})
     event.json('minecraft:recipe/arrow', {"type":"minecraft:crafting_shaped","category":"equipment","pattern":["#","A","B"],"key":{"#":{"tag":"c:nuggets/iron"},"A":{"tag":"c:rods/wooden"},"B":{"item":"minecraft:feather"}},"result":{"id":"minecraft:arrow","count":4}})
+    event.json('icys-better-horses:recipe/upgraded_saddle', {"type":"minecraft:crafting_shaped","category":"equipment","pattern":["###","#A#","BBB"],"key":{"#":{"item":"minecraft:iron_ingot"},"A":{"item":"minecraft:saddle"},"B":{"item":"minecraft:copper_ingot"}},"result":{"id":"icys-better-horses:upgraded_saddle","count":1}})
 })
 ServerEvents.recipes(event => {
     event.shaped(Item.of('pneumaticcraft:advanced_pressure_tube', 4), ['#A#', 'ABA', '#A#'], { '#': '#c:rods/steel', 'A': 'create:industrial_iron_block', 'B': 'pneumaticcraft:reinforced_pressure_tube' }).id('kubejsstudio:advanced_pressure_tube')

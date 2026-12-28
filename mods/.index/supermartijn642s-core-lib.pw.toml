@@ -1,0 +1,18 @@
+filename = 'supermartijn642corelib-1.1.30-neoforge-mc1.21.jar'
+name = "SuperMartijn642's Core Lib"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.30-neoforge-mc1.21'
+
+[download]
+hash = '7690add2b698001ffedaabc1af67a9bacde3a8acfb83e9d7fb767e07c04ad9b62a2d564c12b277a6debd8a7aecec40117ae359b7cc4def81bae1388b0b40256f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rOUBggPv/versions/obGIXpaM/supermartijn642corelib-1.1.30-neoforge-mc1.21.jar'
+
+[update.modrinth]
+mod-id = 'rOUBggPv'
+version = 'obGIXpaM'

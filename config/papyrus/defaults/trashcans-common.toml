@@ -1,0 +1,6 @@
+# The defaults Papyrus last wrote 'trashcans-common.toml' with.
+# Used to tell values left at their default from changed ones; don't edit this file.
+
+retrieveDeletedItems = true
+
+allowVoidingNuclearWaste = false

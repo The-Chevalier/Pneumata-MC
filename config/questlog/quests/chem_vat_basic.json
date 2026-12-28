@@ -1,6 +1,6 @@
 {
   "title": "Chemical Vat",
-  "description": "A key appliance for creating many things, Chemical Vats can also be used as boilers, producing large quantities of Steam! The simplest Chemical Vat can be made with Cast Iron.\nThe Chemical Vat can be equipped with attachments to make it work. One such attachment is the Industrial Mixer. More advanced Vats can be equipped with electrodes.",
+  "description": "A key appliance for creating many things, Chemical Vats can also be used as boilers, producing large quantities of Steam! The simplest Chemical Vat can be made with Cast Iron.\nThe Chemical Vat can be equipped with attachments to make it work. One such attachment is the Industrial Mixer. More advanced Vats can be equipped with electrodes.\n\nThe Chemical Vat can be as big or as small as needed, but some recipes may require a certain amount of space for attachments!",
   "icon": {
     "item": "tfmg:cast_iron_chemical_vat"
   },
@@ -9,9 +9,9 @@
   "objectives": [
     {
       "type": "questlog:item_craft",
-      "name": "Make enough Cast Iron Chemical Vat Blocks",
+      "name": "Make some Cast Iron Chemical Vat Blocks",
       "item": "tfmg:cast_iron_chemical_vat",
-      "required_amount": 18
+      "required_amount": 4
     }
   ],
   "prerequisites": [],
