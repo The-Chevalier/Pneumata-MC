@@ -1,0 +1,18 @@
+filename = 'No Durability-neoforge-1.21.1-1.0.0.jar'
+name = 'No Durability'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '7d5fda35d4be679dc99127b11e3d1a7b4cc5ef81118745cc76cfd5d324643ed57845dc12163d4944065e2ed3c21b9f489af9482676d117a864a6fe9c40557650'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ocTJw65g/versions/qvDfxucs/No Durability-neoforge-1.21.1-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'ocTJw65g'
+version = 'qvDfxucs'

@@ -1,0 +1,13 @@
+{
+  "title": "Acquiring Water",
+  "description": "Steam power starts with ample water. It's possible to use fluid pumps on infinite water sources to siphon infinite water!",
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "chapter": "pnc_start",
+  "sort_order": 4,
+  "include_in_main": true,
+  "objectives": [],
+  "prerequisites": [],
+  "rewards": []
+}

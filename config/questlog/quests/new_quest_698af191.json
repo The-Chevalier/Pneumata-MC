@@ -1,0 +1,19 @@
+{
+  "title": "Biomass",
+  "description": "An excess of crop output can be processed into biomass...",
+  "icon": {
+    "item": "createaddition:biomass_pellet_block"
+  },
+  "chapter": "tfmg_steel",
+  "sort_order": 5,
+  "include_in_main": true,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "createaddition:biomass_pellet_block",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [],
+  "rewards": []
+}

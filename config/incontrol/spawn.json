@@ -28,10 +28,5 @@
   {
     "mob": "scguns:sky_carrier",
     "result": "deny"
-  },
-  {
-    "mob": "minecraft:creeper",
-    "mincount": 3,
-    "result": "deny"
   }
 ]

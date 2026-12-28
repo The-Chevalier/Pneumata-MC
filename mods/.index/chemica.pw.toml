@@ -1,27 +1,27 @@
-filename = 'chemica-1.21.1-0.7.0.jar'
+filename = 'chemica-1.21.1-0.7.2.jar'
 name = 'Chemica'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '0.7.0'
+x-prismlauncher-version-number = '0.7.2'
 
 [download]
-hash = 'a95e459bbe20db9ce547b7de731fa69fcc3ec10c132ca13215cfe8949e892ae53f71a90935191e21dadc1c5a4c65df3611d3c4265eb3b005fa378fad3396ed0a'
+hash = '506e1e9ef87cdc3e9a0896f7b946e7cc28cbdb44c236c557aa3a882ea49b055ddb7875ac35769a4cdbd3db9b5b94a195a357a97c45f36038f438244714e22750'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/E6GusVzz/versions/vVp5FCYf/chemica-1.21.1-0.7.0.jar'
+url = 'https://cdn.modrinth.com/data/E6GusVzz/versions/2vtPujZG/chemica-1.21.1-0.7.2.jar'
 
 [update.modrinth]
 mod-id = 'E6GusVzz'
-version = 'vVp5FCYf'
+version = '2vtPujZG'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'hC1xYvnS'
 type = 'REQUIRED'
-version = 'Kw93Pv7B'
+version = 'o8aSx7yp'
 
 [[x-prismlauncher-dependencies]]
 addonId = '71o627pK'
 type = 'EMBEDDED'
-version = 'jt3Hhj5K'
+version = 'i1WAQWQe'

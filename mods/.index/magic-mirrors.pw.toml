@@ -1,0 +1,18 @@
+filename = 'magicmirrors-neoforge-1.0.29-1.21.1.jar'
+name = 'Magic Mirrors'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'magicmirrors-neoforge-1.0.29-1.21.1.jar'
+
+[download]
+hash = 'bc2c5986f5a778c4195cfe81292c02430a4d421b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9707845
+project-id = 1537478

@@ -1,0 +1,23 @@
+{
+  "title": "Surgery Chair",
+  "description": "Utilizing machinery, your vessel body can be altered with a variety of technology. It all begins with the Surgery Chair and a mechanical arm!",
+  "icon": {
+    "item": "chromeware:surgery_chair"
+  },
+  "chapter": "chromeware",
+  "sort_order": 0,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "chromeware:surgery_chair",
+      "required_amount": 1
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "create:mechanical_arm",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [],
+  "rewards": []
+}

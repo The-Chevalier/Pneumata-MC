@@ -1,0 +1,12 @@
+{
+  "title": "The Watchmen",
+  "description": "The world is overrun with biomechanical lifeforms collectively known as the Watchmen, strange aberrant machines under the spell of something divinely ancient.\n\nAll Watchmen have a chance to drop metals, cores, and their ichor, which can be used to seal wounds.",
+  "icon": {
+    "item": "minecraft:skeleton_skull"
+  },
+  "chapter": "main",
+  "sort_order": 1,
+  "objectives": [],
+  "prerequisites": [],
+  "rewards": []
+}

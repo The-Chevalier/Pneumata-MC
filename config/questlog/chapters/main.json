@@ -1,0 +1,9 @@
+{
+  "name": "Pneumata MC",
+  "icon": {
+    "item": "minecraft:skeleton_skull"
+  },
+  "order": 0,
+  "default_chapter": true,
+  "hidden": false
+}

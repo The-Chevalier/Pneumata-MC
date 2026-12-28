@@ -1,0 +1,32 @@
+{
+  "title": "Chemical Vat",
+  "description": "A key appliance for creating many things, Chemical Vats can also be used as boilers, producing large quantities of Steam! The simplest Chemical Vat can be made with Cast Iron.\nThe Chemical Vat can be equipped with attachments to make it work. One such attachment is the Industrial Mixer. More advanced Vats can be equipped with electrodes.\n\nThe Chemical Vat can be as big or as small as needed, but some recipes may require a certain amount of space for attachments!",
+  "icon": {
+    "item": "tfmg:cast_iron_chemical_vat"
+  },
+  "chapter": "pnc_start",
+  "sort_order": 3,
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "name": "Make some Cast Iron Chemical Vat Blocks",
+      "item": "tfmg:cast_iron_chemical_vat",
+      "required_amount": 4
+    }
+  ],
+  "prerequisites": [],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "name": "A must-have for Fluid Logistics! Requires redstone power.",
+      "item": "embers:fluid_extractor",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "name": "An essential logistic block. Needs the Fluid Extractor!",
+      "item": "embers:fluid_pipe",
+      "count": 16
+    }
+  ]
+}

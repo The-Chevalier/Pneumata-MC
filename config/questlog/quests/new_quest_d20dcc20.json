@@ -1,0 +1,24 @@
+{
+  "title": "Armor Plates",
+  "description": "The key to utilizing pneumatic armor is its plating system. Different tiers of plating can be installed into each piece of the armor, and will grant incredible defense.",
+  "icon": {
+    "item": "protection_pixel:ironarmorplate"
+  },
+  "chapter": "prot_pixel",
+  "sort_order": 2,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "protection_pixel:ironarmorplate",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:new_quest_20f7d7de",
+      "required_amount": 1
+    }
+  ],
+  "rewards": []
+}

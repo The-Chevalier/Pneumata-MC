@@ -1,0 +1,19 @@
+{
+  "title": "Hydroponics",
+  "description": "One use for ample rotational force is growing crops with hydroponics! To start, craft a tray.",
+  "icon": {
+    "item": "create_hydroponics:iron_tray"
+  },
+  "chapter": "tfmg_steel",
+  "sort_order": 4,
+  "include_in_main": true,
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "create_hydroponics:iron_tray",
+      "required_amount": 1
+    }
+  ],
+  "prerequisites": [],
+  "rewards": []
+}

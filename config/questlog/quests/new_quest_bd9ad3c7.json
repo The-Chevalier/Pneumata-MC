@@ -1,0 +1,12 @@
+{
+  "title": "The Fraktans",
+  "description": "Also known as Varakan, the majority of these lizardfolk won't take kindly to your presence, as you are considered especially cursed.",
+  "icon": {
+    "item": "minecraft:crossbow"
+  },
+  "chapter": "main",
+  "sort_order": 2,
+  "objectives": [],
+  "prerequisites": [],
+  "rewards": []
+}

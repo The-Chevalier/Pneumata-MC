@@ -1,0 +1,33 @@
+filename = 'xmmp-1.3.0-1.21.1-neoforge.jar'
+name = "Xaero's Maps: Multiplayer+"
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.0+1.21.1-neoforge for neoforge 1.21.1'
+
+[download]
+hash = '208f84943314414e23adaf4593e26eb9a4a34b25'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10212016
+project-id = 1525919
+
+[[x-prismlauncher-dependencies]]
+addonId = '317780'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '351264'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '263420'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '667299'
+type = 'REQUIRED'
