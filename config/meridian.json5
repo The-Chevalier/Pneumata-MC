@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "terrain": {
+    "enabled": true,
+    "disabledDimensions": [],
+    "distanceBlocks": 4096,
+    "entireWorld": false,
+    "detail": "LOW",
+    "trees": true,
+    "groundPlants": true,
+    "generate": true,
+    "lightspeed": true,
+    "generationDevice": "BOTH",
+    "fixedFeatures": false,
+    "failureNotice": true
+  },
+  "storage": {
+    "recordSeenTerrain": true,
+    "importSavedWorld": true,
+    "saveGeneratedTerrain": true,
+    "generatedTerrainLimit": "AUTOMATIC"
+  },
+  "appearance": {
+    "extendedClouds": true,
+    "earthCurvature": "OFF",
+    "antiAliasing": true,
+    "shaderSupport": "AUTOMATIC",
+    "horizonFade": true,
+    "horizonFadeStart": 0.55,
+    "atmosphericHaze": 0.5,
+    "overrideVanillaFog": true
+  },
+  "performance": {
+    "resourceMode": "AUTOMATIC",
+    "generationThreads": 4,
+    "generationQueue": 128,
+    "geometryMegabytes": 1024,
+    "uploadBudgetMillis": 2.0,
+    "uploadMegabytes": 8,
+    "sampleCacheMegabytes": 128,
+    "pendingMeshMegabytes": 128,
+    "recordingThreads": 2,
+    "recordingQueue": 32,
+    "recordingBudgetMillis": 0.5,
+    "recordingMemoryTiles": 2048
+  },
+  "server": {
+    "shareWorldgenAndSeed": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Electric Age",
+  "icon": {
+    "item": "createaddition:alternator"
+  },
+  "order": 6,
+  "default_chapter": false,
+  "hidden": false
+}

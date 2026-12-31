@@ -3,7 +3,7 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 0,
+  "tab": 2,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
@@ -45,13 +45,13 @@
   "pinnedFiles": [],
   "pinnedFolders": [],
   "favorites": [],
-  "recipesSelected": "chemica:vat_machine_recipe/vat_reaction/steam",
-  "recipesSearch": "chemica:vat_machine_recipe/vat_reaction/steam",
+  "recipesSelected": "compressedcreativity:crafting/rotational_compressor",
+  "recipesSearch": "compressedcreativity:crafting/rotational_compressor",
   "tagsRegistry": "item",
   "tagsSelected": "",
   "tagsSearch": "",
   "lootSelected": "create:blocks/acacia_window",
-  "lootSearch": "@compr",
+  "lootSearch": "",
   "propsSelected": "",
   "propsSearch": "",
   "createRegistry": "item",
@@ -59,6 +59,7 @@
   "createSearch": "",
   "filesOpen": [],
   "recentPicks": [
+    "item compressedcreativity:rotational_compressor",
     "item minecraft:iron_ingot",
     "item #c:nuggets/iron",
     "item #c:ingots/copper",
@@ -69,8 +70,7 @@
     "item minecraft:netherrack",
     "item create:scoria",
     "item minecraft:soul_sand",
-    "item #c:cobblestones/deepslate",
-    "item minecraft:amethyst_shard"
+    "item #c:cobblestones/deepslate"
   ],
   "filesActive": -1
 }

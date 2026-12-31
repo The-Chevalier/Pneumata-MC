@@ -367,3 +367,10 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: kubejsstudio:my_recipe
+ServerEvents.recipes(event => {
+    event.shapeless(
+      'minecraft:stone',
+      ['minecraft:cobblestone']
+    ).id('kubejsstudio:my_recipe')
+})

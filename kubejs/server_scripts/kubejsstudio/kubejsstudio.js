@@ -374,3 +374,21 @@ ServerEvents.recipes(event => {
       ['minecraft:cobblestone']
     ).id('kubejsstudio:my_recipe')
 })
+// kubejsstudio custom: kubejsstudio:liquid_burning/steam
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejsstudio:recipe/liquid_burning/steam',
+      {
+        "neoforge:conditions": [
+          {
+            "type": "createaddition:has_fluid_tag",
+            "fluidTag": "c:creosote"
+          }
+        ],
+        "type": "createaddition:liquid_burning",
+        "burn_time": 4000,
+        "ingredients": [{"type":"neoforge:tag","amount":1000,"tag":"c:steam"}],
+        "results": []
+      }
+    )
+})

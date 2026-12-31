@@ -25,10 +25,6 @@
   "showJeiChatMessages": true,
   "reloadAfterRemoval": false,
   "blacklistedItems": [
-    "create:large_water_wheel",
-    "createaddition:connector",
-    "createaddition:small_light_connector",
-    "createaddition:large_connector",
-    "createaddition:redstone_relay"
+    "create:large_water_wheel"
   ]
 }

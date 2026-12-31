@@ -1,0 +1,12 @@
+{
+  "title": "Alternator",
+  "description": "Rotational force and pressure are powerful, but struggle to transmit over long distances. This issue can be solved through producing electricity!\n\nTo convert rotational force into electricity, one must use an Alternator. Conversely, converting electricity to rotational force requires the Electric Motor.",
+  "icon": {
+    "item": "createaddition:alternator"
+  },
+  "chapter": "electricity",
+  "sort_order": 0,
+  "objectives": [],
+  "prerequisites": [],
+  "rewards": []
+}

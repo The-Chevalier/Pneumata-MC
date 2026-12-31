@@ -1,0 +1,12 @@
+{
+  "title": "Pneumatic Dynamo",
+  "description": "Pressure can be converted into electricity via the Pneumatic Dynamo. In turn, electricity can be turned into pressure via the Flux Compressor",
+  "icon": {
+    "item": "pneumaticcraft:pneumatic_dynamo"
+  },
+  "chapter": "electricity",
+  "sort_order": 1,
+  "objectives": [],
+  "prerequisites": [],
+  "rewards": []
+}
